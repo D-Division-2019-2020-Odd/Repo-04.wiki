@@ -1,4 +1,5 @@
-# WHITE BOARD CLEANER
+# Gathering Pertinent Information 
+
 [AUTOMATIC WHITE BOARD CLEANER](https://youtu.be/iEMG1TjYbiE)
 
 
