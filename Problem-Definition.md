@@ -20,12 +20,18 @@
 ## CONSTRAINTS
 1.It should cost within ₹4000.
 2. It should take less time to clean the board.
-3. 
+3.
+ 
 4.
+
 5.
+
 6.
+
 7.
+
 8.
+
 
 ## FUNCTIONS
 1.
